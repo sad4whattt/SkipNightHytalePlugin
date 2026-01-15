@@ -21,6 +21,13 @@ Skips the night automatically when **50% or more** of players in the world are s
 - At night, get into bed like normal.
 - Once enough players are sleeping, the plugin skips the night for everyone in that world.
 
+### Operator Command
+
+- `/nightskip` - Shows the current requirement.
+- `/nightskip 2` - Requires 2 players sleeping to skip night.
+- `/nightskip 50%` - Requires 50% of players sleeping to skip night.
+- `/nightskip reset` - Resets to default (50%).
+
 ## Building
 
 **Requirements:** Java 21+ and `HytaleServer.jar` available at `../AFKPlugin/libs/HytaleServer.jar`
