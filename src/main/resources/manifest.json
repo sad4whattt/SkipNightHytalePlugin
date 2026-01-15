@@ -1,0 +1,8 @@
+{
+  "Group": "Snipr",
+  "Name": "MassSleepPlugin",
+  "Version": "1.0.0",
+  "Main": "com.snipr.masssleep.MassSleepPlugin",
+  "Description": "Skips night when 50% or more players are sleeping",
+  "IncludesAssetPack": false
+}
